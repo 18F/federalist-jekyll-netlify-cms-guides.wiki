@@ -1,9 +1,10 @@
 # Tweaks to scraping prior to the final content pull
 
-1. Free text notes underneath links on state resource pages should be brought in
+1. State Resource pages
     * Editing `scripts/scrape-state-pages.js`
+    * Free text notes underneath links on state resource pages should be brought in
     * Store the value in a fourth property on the object called `note` (other props: `href`, `type`, `descriptor`)
-2. Consumer Education
+2. Consumer Education pages
     * Editing `scripts/scrape-consumer-ed.js` 
     * Section header pages are missing the "nav" area at the bottom of the page?
     * Apply kramdown IAL/style on Consumer Education pages so that text wraps correctly
