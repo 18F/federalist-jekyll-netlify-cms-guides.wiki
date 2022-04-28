@@ -1,0 +1,1 @@
+Eventual page for explaining how the ordering works of the changes that appear in the workflow "Draft" column.
