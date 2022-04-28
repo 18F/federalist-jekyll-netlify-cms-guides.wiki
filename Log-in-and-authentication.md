@@ -1,0 +1,15 @@
+Once Netlify CMS is enabled on production for ChildCare.gov, you’ll be able to navigate to https://ChildCare.gov/admin. Since Netlify CMS is currently enabled on the beta site, you’ll follow the below log-in steps.
+
+1. Go to Netlify CMS: https://beta.childcare.gov/admin
+2. Log in with your GitHub credentials.
+
+_Content manager login page_
+
+### Troubleshooting
+
+If you see the error: _“You have not logged-in to Federalist within the past 24 hours. Please log in to Federalist and try again.”_ (see screenshot below) — please go to https://federalistapp.18f.gov/ and log in with your GitHub credentials. Then come back to the admin page and try to log in again. This should fix the issue, but if it doesn’t, contact federalist-support@gsa.gov.
+
+_Federalist log-in error message_
+
+_Federalist-GitHub authentication page_
+
