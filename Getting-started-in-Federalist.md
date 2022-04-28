@@ -14,7 +14,7 @@ See https://github.com/HHS/childcare-gov/settings/role_details for role descript
 
 You will receive an invitation email. When you accept, you can then be added to Federalist.
 
-## Federalist and Netlify CMS access
+### Federalist and Netlify CMS access
 
 Once you have GitHub access, send an email to the Federalist support team (federalist-support@gsa.gov) with the following information:
 
