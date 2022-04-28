@@ -14,32 +14,33 @@ Netlify CMS provides a user interface (UI) based on your content. This allows wr
 
 _Netlify CMS Contents page_
 
-Contents is the CMS landing page. It allows you to navigate all the content on your site. We’ll go over Workflow and Media later in the documentation.
+**Contents** is the CMS landing page. It allows you to navigate all the content on your site. We’ll go over Workflow and Media later in the documentation.
 
-On the top right of the above screenshot, you’ll see your GitHub profile picture. Click on this link and select Logout from the menu to log out of the CMS.
+On the top right of the above screenshot, you’ll see your GitHub profile picture. Click on this link and select **Logout** from the menu to log out of the CMS.
 
-On the left, you’ll see Collections. Collections is a Netlify-specific name for types of content on your site. Netlify CMS is extensible so developers can convert more and more site content from code (they have to update) to customizable content (you can update). 
+On the left, you’ll see **Collections**. Collections is a Netlify-specific name for types of content on your site. Netlify CMS is extensible so developers can convert more and more site content from code (they have to update) to customizable content (you can update). 
 
 We’ve identified the following most commonly updated content on ChildCare.gov:
-Basic Pages covers pages with a simple title-and-text layout. This includes the About ChildCare.gov page, COVID resources page, and Disclaimers page.
+
+**Basic Pages** covers pages with a simple title-and-text layout. This includes the About ChildCare.gov page, COVID resources page, and Disclaimers page.
 
 _Contact page in the editor and in the browser_
 
-Consumer Ed pages include the Learn More landing page and all of the Consumer Education pages. 
+**Consumer Ed Pages** include the Learn More landing page and all of the Consumer Education pages. 
 
 _Consumer Education page in the editor and in the browser_
 
-State Resource pages are divided into 56 states and territories. Each state has four sub-pages: 
+**State Resource Pages** are divided into 56 states and territories. Each state has four sub-pages: 
 
-Understanding and Finding Child Care
-Financial Assistance For Families 
-Health & Social Services 
-Child Development & Early Learning
+* Understanding and Finding Child Care
+* Financial Assistance For Families 
+* Health & Social Services 
+* Child Development & Early Learning
 
 _State Resource page in the editor and in the browser_
 
 
-Site Navigation allows you to edit the links at the top of each page (COVID-19, Find Child Care, See your State’s Resources, and Learn More). There are a maximum of four links in this section to make sure they always fit on desktop, tablet, and mobile. 
+**Site Navigation** allows you to edit the links at the top of each page (COVID-19, Find Child Care, See your State’s Resources, and Learn More). There are a maximum of four links in this section to make sure they always fit on desktop, tablet, and mobile. 
 
 _Site navigation in the editor_
 
