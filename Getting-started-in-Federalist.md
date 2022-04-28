@@ -12,6 +12,10 @@ Manage permissions at https://github.com/HHS/childcare-gov/settings/access
 
 See https://github.com/HHS/childcare-gov/settings/role_details for role descriptions. 
 
+![GitHub HHS Access Management page](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image30.png)
+
+_GitHub HHS Access Management page_
+
 You will receive an invitation email. When you accept, you can then be added to Federalist.
 
 ### Federalist and Netlify CMS access
