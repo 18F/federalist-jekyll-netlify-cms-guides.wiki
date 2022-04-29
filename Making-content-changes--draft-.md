@@ -16,7 +16,7 @@ _Alabama State Resource pages_
 1. Click on the sub-page **Alabama: Understanding and Finding Child Care**. Currently, we’re not able to display the sub-pages when you click on the state name. (This is part of our future recommendations.)
 1. View the four (4) fields that make up each state sub-page:
 * The **permalink**, which is short for “permanent link,” is the full URL for a given post. Note: if you change it in English, make sure you change the corresponding permalink in Spanish. This is not automatic (yet).
-* The **title** appears both at the top of the page as the first heading (known as an <H1> tag in HTML) and in the browser window (known as a <title> tag in HTML).
+* The **title** appears both at the top of the page as the first heading (known as an H1 tag in HTML) and in the browser window (known as a <title> tag in HTML).
 * The **description** text appears at the top of the page introducing the sub-page content.
 * **Sections** are a nested group of fields. Each section has a Section Title and at least one link. Notice that the Child Care Search section has one (1) link but Choosing Quality Care for Your Children has four (4) links. Click the Add link button to add another link. There is currently no limit to the number of links you can add.
  
@@ -45,7 +45,8 @@ Here’s how you’d add a new page under Paying for Child Care in English.
 Under Collections, click on English Consumer Ed Pages in the left navigation.
 Click on the New Consumer Ed Page button. You can also use the Quick add > English Consumer Ed Page at the top of the admin navigation.
 Complete the six (6) fields that make up a Consumer Education page:
-The Permalink, which is short for “permanent link,” is the full URL for a given post. Note: if you change it in English, make sure you change the corresponding permalink in Spanish. This is not automatic (yet).The Title appears both at the top of the page as the first heading (known as an h1 tag in HTML) and in the browser window (known as a **title** tag in HTML).
+The Permalink, which is short for “permanent link,” is the full URL for a given post. Note: if you change it in English, make sure you change the corresponding permalink in Spanish. This is not automatic (yet).
+The Title appears both at the top of the page as the first heading (known as an H-one tag in HTML) and in the browser window (known as a **title** tag in HTML).
 The Section dropdown menu lets you select one of the Consumer Education main topics. Note: if you change the section a page belongs to, you’ll have to update the permalink manually.
 The Section Header toggle enables the Learn More Image and Learn More Description that appear on the Learn More landing page.
 This new page isn’t a new section, so let’s make sure this toggle is turned off.
