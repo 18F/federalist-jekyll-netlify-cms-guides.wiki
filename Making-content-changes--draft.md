@@ -20,13 +20,17 @@ _Alabama State Resource pages_
 * The **description** text appears at the top of the page introducing the sub-page content.
 * **Sections** are a nested group of fields. Each section has a Section Title and at least one link. Notice that the Child Care Search section has one (1) link but Choosing Quality Care for Your Children has four (4) links. Click the Add link button to add another link. There is currently no limit to the number of links you can add.
  
-1. Sections have nested fields for a section title and links.
+![Sections have nested fields for a section title and links.](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image24.png)
+_Sections have nested fields for a section title and links._
 
 1. Let’s add a new link under Child Care Search. Each link has three fields:
 1. Type. Choose either link or telephone from the dropdown list.
 1. Telephone makes sure the phone number is accessible on mobile devices.
 1. Displayed text is the link label.
 1. Destination link is the URL.
+
+![Each link has three fields.](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image6.png)
+_Each link has three fields._
 
 
 1. Save your changes.
@@ -36,8 +40,11 @@ Add, edit, and maintain content on Consumer Education pages
 The Consumer Education pages use a different layout template from other site pages. In order to reuse content and avoid duplication, we let the Consumer Education pages dynamically drive other sections of the site. 
 Making a change in the Title, Description, or Sort Order of a page will reflect in the dynamically driven sections:
 
-The Learn More page is dynamically driven by the Consumer Education pages.
+![The Learn More page is dynamically driven by the Consumer Education pages.](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image29.png)
+_The Learn More page is dynamically driven by the Consumer Education pages._
 
+![The Consumer Education side navigation is dynamically driven by the Consumer Education pages.](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image29.png)
+_The Consumer Education side navigation is dynamically driven by the Consumer Education pages._
 
 The Consumer Education side navigation is dynamically driven by the Consumer Education pages.
 
@@ -54,9 +61,11 @@ Display the page according to its numeric Sort Order. Changing this field in Eng
 The Body field contains the main page content.
 Click Save.
 
-Consumer Education fields
+![Consumer Education fields.](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image15.png)
+_Consumer Education fields._
 
-Consumer Education fields continued
+![Consumer Education fields continued.](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image26.png)
+_Consumer Education fields continued._
 
 
 Add, edit, and maintain content on Basic pages 
@@ -81,6 +90,9 @@ Once you’re ready, click Save.
 
 Saving content
 Once you make a change, the Save button will immediately become enabled and the collection shows Unsaved Changes. See screenshot below.
+
+![Screenshot of saving content.](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image22.png)
+_Screenshot of saving content._
 
 If you try to move away from the page editor without saving, Netlify CMS will ask you “Are you sure you want to leave this page?” It’s safer to click Save as you work.
 
