@@ -31,7 +31,6 @@ _Sections have nested fields for a section title and links._
 * **Destination link** is the URL.
 
 ![Each link has three fields.](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image6.png)
-_Each link has three fields._
 
 5. Save your changes.
 
@@ -104,7 +103,6 @@ _Screenshot of saving content._
 If you try to move away from the page editor without saving, Netlify CMS will ask you _“Are you sure you want to leave this page?”_ It’s safer to click **Save** as you work.
 
 !["Are you sure you want to leave this page?" screenshot](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image23.png)
-_"Are you sure you want to leave this page?" screenshot_
 
 ## Formatting content
 
@@ -173,6 +171,5 @@ The site navigation links are also managed in Netlify CMS. Here’s how you woul
 8. Click **Save**.
 
 ![Site navigation with a new link.](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image2.png)
-_Site navigation with a new link._
 
 **Note:** Make sure that you create a corresponding navigation link in the **Spanish Homepage Navigation** menu. The **Destination** URL should begin with /es/.
