@@ -10,12 +10,12 @@ The **State Resource** pages have a more complex layout, but we’ve tried to el
 ![Alabama State Resource pages](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image4.png)
 _Alabama State Resource pages_
 
-1. For example, here’s how you’d edit the **Alabama State Resource** pages in English. 
+For example, here’s how to edit the **Alabama State Resource** pages in English. 
 
 1. Under **Collections**, click on **English State Resource Pages** in the left navigation.
-1. Click on the sub-page **Alabama: Understanding and Finding Child Care**. 
+2. Click on the sub-page **Alabama: Understanding and Finding Child Care**. 
 * Currently, we’re not able to display the sub-pages when you click on the state name. (This is part of our future recommendations.)
-1. View the four (4) fields that make up each state sub-page:
+3. View the four (4) fields that make up each state sub-page:
 * The **permalink**, which is short for “permanent link,” is the full URL for a given post. Note: if you change it in English, make sure you change the corresponding permalink in Spanish. This is not automatic (yet).
 * The **title** appears both at the top of the page as the first heading (known as an `<H1>` tag in HTML) and in the browser window (known as a `<title>` tag in HTML).
 * The **description** text appears at the top of the page introducing the sub-page content.
@@ -27,8 +27,8 @@ _Sections have nested fields for a section title and links._
 4. Let’s add a new link under **Child Care Search**. Each link has three fields:
 * **Type**. Choose either **link** or **telephone** from the dropdown list.
 * **Telephone** makes sure the phone number is accessible on mobile devices.
-* Displayed text is the link label.
-* Destination link is the URL.
+* **Displayed text** is the link label.
+* **Destination link** is the URL.
 
 ![Each link has three fields.](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image6.png)
 _Each link has three fields._
@@ -49,38 +49,29 @@ _The Learn More page is dynamically driven by the Consumer Education pages._
 ![The Consumer Education side navigation is dynamically driven by the Consumer Education pages.](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image3.png)
 _The Consumer Education side navigation is dynamically driven by the Consumer Education pages._
 
-Here’s how you’d add a new page under **Paying for Child Care** in English.
+Here’s how tp add a new page under **Paying for Child Care** in English.
 
 1. Under **Collections**, click on **English Consumer Ed Pages** in the left navigation.
-
 2. Click on the **New Consumer Ed Page** button. You can also use the **Quick add > English Consumer Ed Page** at the top of the admin navigation.
-
 3. Complete the six (6) fields that make up a Consumer Education page:
-
-a. The **Permalink**, which is short for “permanent link,” is the full URL for a given post. Note: if you change it in English, make sure you change the corresponding permalink in Spanish. This is not automatic (yet).
-
+* The **Permalink**, which is short for “permanent link,” is the full URL for a given post. Note: if you change it in English, make sure you change the corresponding permalink in Spanish. This is not automatic (yet).
 * The **Title** appears both at the top of the page as the first heading (known as an `<H1>` tag in HTML) and in the browser window (known as a `<title>` tag in HTML).
-
 * The **Section** dropdown menu lets you select one of the Consumer Education main topics. Note: if you change the section a page belongs to, you’ll have to update the permalink manually.
-
 * The **Section Header** toggle enables the **Learn More Image** and **Learn More Description** that appear on the _Learn More_ landing page.
-
 * This new page isn’t a new section, so let’s make sure this toggle is turned off.
-
 * Display the page according to its numeric Sort Order. Changing this field in English will change it for Spanish too.
 * The Body field contains the main page content.
-
 4. Click Save.
 
 ![Consumer Education fields.](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image15.png)
-_Consumer Education fields._
+_Consumer Education fields_
 
 ![Consumer Education fields continued.](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image26.png)
-_Consumer Education fields continued._
+_Consumer Education fields continued_
 
 ## Add, edit, and maintain content on Basic pages 
 
-The **Basic** pages have their own layout. The following pages are included in the Basic pages collection:
+The **Basic** pages have their own layout. The following pages are included in the **Basic** pages collection:
 
 * About ChildCare.gov
 * Contact Us
@@ -100,7 +91,7 @@ Here’s how you’d create a new **Basic** page in English.
 2. Click on the **New English Basic Page** button. You can also use the **Quick add > English Basic Page** at the top of the admin navigation.
 3. Enter a title in the **Title** field.
 4. Enter content in the **Body** field.
-a. Make formatting changes using Rich Text or Markdown. 
+* Make formatting changes using Rich Text or Markdown. 
 5. Once you’re ready, click **Save**.
 
 ## Saving content
@@ -147,18 +138,12 @@ The image widget allows editors to upload an image or select an existing one fro
 _Screenshot of selecting an image._
 
 2. Select the **Image** option. 
-
 3. This creates an image object within the content. By default, it has three fields: **Image, Alt text,** and **Title**.
-
 4. To select an image, select **Choose an image** or **Insert from URL**. 
-
-a. **Choose an image** opens up the media library. You can upload a new image or select an existing image. 
-
+* **Choose an image** opens up the media library. You can upload a new image or select an existing image. 
 * Click **Choose selected** to use the selected image. 
-
 * To cancel, click outside the library or click the **Close** button.
-
-b. If you used the **Copy Path** feature on another site image, you can **Insert from URL**. If you use an image from another website, make sure it’s public and visible to everyone.
+* If you used the **Copy Path** feature on another site image, you can **Insert from URL**. If you use an image from another website, make sure it’s public and visible to everyone.
 
 5. Click **Save**.
 
@@ -176,21 +161,15 @@ Most common file types are allowed, including PDF.
 The site navigation links are also managed in Netlify CMS. Here’s how you would add or edit a navigation link in English.
 
 1. Under **Collections**, click **Site Navigation** in the left navigation.
-
 2. Click **English Homepage Navigation**.
-
 3. Click the expand arrow to show all of the navigation fields.
 
 ![Screenshot of workflow.](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image1.png)
 
 4. Click the **Add link** button to add another set of fields.
-
 5. Enter the link text in the **Text** field.
-
 6. Enter the link URL in the **Destination** field.
-
 7. Drag and drop the new fields to reorder them in the navigation.
-
 8. Click **Save**.
 
 ![Site navigation with a new link.](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image2.png)
