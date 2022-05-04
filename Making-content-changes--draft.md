@@ -96,6 +96,9 @@ _Screenshot of saving content._
 
 If you try to move away from the page editor without saving, Netlify CMS will ask you “Are you sure you want to leave this page?” It’s safer to click Save as you work.
 
+!["Are you sure you want to leave this page?" screenshot](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image23.png)
+_"Are you sure you want to leave this page?" screenshot_
+
 Formatting content
 There are two ways of formatting content in Netlify CMS: Rich text and Markdown.
 Rich text 
@@ -105,22 +108,33 @@ Markdown is a lightweight markup language that you can use to add formatting ele
 Kramdown is the version of Markdown that Jekyll processes. It provides small snippets of code to easily style content. 
 These Kramdown codes can be used to attach USWDS styling classes (or your own!). For example, we use Kramdown codes on external links. We attach the Kramdown code {: .usa-link--external} to display the external link icon style.
 This feature is also used to style tables. Using Kramdown, we add an HTML id and class to create an anchor link for each table and give them a USWDS table style.
-Example of Kramdown classes used to style tables
+
+![Example of Kramdown classes used to style tables](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image16.png)
+_Example of Kramdown classes used to style tables_
+
 Add images to content
 Note: Some page layouts (Home, State Resources Home, and Learn More) include images that are dynamically configured and are not (yet) editable in the CMS. The following instructions are for images within Netlify CMS content pages. 
 The image widget allows editors to upload an image or select an existing one from the media library. 
-Click on the Add component button.
 
+1. Click on the Add component button.
 
-Select the Image option. 
-This creates an image object within the content. By default, it has three fields: Image, Alt text, and Title.
-To select an image, select Choose an image or Insert from URL. 
+![Screenshot of selecting an image.](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image11.png)
+_Screenshot of selecting an image._
+
+2. Select the Image option. 
+
+3. This creates an image object within the content. By default, it has three fields: Image, Alt text, and Title.
+
+4. To select an image, select Choose an image or Insert from URL. 
 Choose an image opens up the media library. You can upload a new image or select an existing image. 
 Click Choose selected to use the selected image. 
 To cancel, click outside the library or click the Close button.
 If you used the Copy Path feature on another site image, you can Insert from URL. If you use an image from another website, make sure it’s public and visible to everyone.
-Click Save.
 
+5. Click Save.
+
+![Screenshot of media library.](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image27.png)
+_Screenshot of media library._
 
 Media library
 You can manage media assets using the media library. Access the media library by clicking on an image within the content editor or going to the Media tab from the admin page.
@@ -137,7 +151,7 @@ Enter the link URL in the Destination field.
 Drag and drop the new fields to reorder them in the navigation.
 Click Save.
 
-Site navigation with a new link.
-
+![Site navigation with a new link.](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image2.png)
+_Site navigation with a new link._
 
 Note: Make sure that you create a corresponding navigation link in the Spanish Homepage Navigation menu. The Destination URL should begin with /es/.
