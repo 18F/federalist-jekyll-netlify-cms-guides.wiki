@@ -46,7 +46,9 @@ _State Resource page in the editor and in the browser_
 **Site Navigation** allows you to edit the links at the top of each page (_COVID-19, Find Child Care, See your State’s Resources,_ and _Learn More_). There are a maximum of four links in this section to make sure they always fit on desktop, tablet, and mobile. 
 
 ![Site navigation in the editor](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image2.png)
-_Site navigation in the editor_
+
+_Site navigation in the Netlify CMS editor_
 
 ![Site navigation in the browser](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image25.png)
+
 _Site navigation in the browser_
