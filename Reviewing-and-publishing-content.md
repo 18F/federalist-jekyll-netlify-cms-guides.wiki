@@ -1,4 +1,4 @@
-## How to review content
+# How to review content
 
 **Deploy preview links** are a special feature of Netlify CMS. They provide a way to view live content when it has not been published.
 
@@ -10,7 +10,7 @@ Click the **Check for Preview** link to see the page on Federalist. It can take 
 
 The **Check for Preview** link will turn into a **View preview** link when the Federalist page is ready.
 
-## How to publish content (make something go live)
+# How to publish content (make something go live)
 
 There are three states for content on Netlify CMS:
 1. Draft
@@ -25,13 +25,13 @@ Here’s a suggested workflow if you plan to share your draft with others when i
 
 There are two views to move changes along through the review process: **Editorial Workflow** view and **Writing** view.
 
-### Editorial Workflow view
+## Editorial Workflow view
 
 ![](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image8.png)
 
 This view allows you to use the drag and drop functionality to move multiple content changes in one place.
 
-### Writing view
+## Writing view
 
 ![Dropdown menu to select the draft status](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image8.png)
 
@@ -43,7 +43,7 @@ You can also skip **In Review** and go straight from **Draft** → **Ready**.
 
 **Ready** still provides an extra opportunity for review. **Ready** is NOT the same as Publish. 
 
-### Publishing options
+## Publishing options
 
 * **Duplicate:** This creates a new, unsaved draft of the same exact content. 
 * **Publish now:** This signals to GitHub it’s OK to merge in this content and make it live to ChildCare.gov.
@@ -58,7 +58,7 @@ _Publish options from an already published page._
 
 _Publish options from an unpublished page_
 
-## How to unpublish content (or fix something published by mistake) 
+# How to unpublish content (or fix something published by mistake) 
 
 * **Unpublish:** This sets the post status back to Draft
 * **Delete published entry:** This removes the post permanently
