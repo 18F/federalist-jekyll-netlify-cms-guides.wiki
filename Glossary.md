@@ -6,12 +6,6 @@ You don't need to be a developer or know code to update content on ChildCare.gov
 
 The most common questions we hear are 1) Will I break something? 2) Will my change be live immediately? It’s the developers’ job to make sure neither happens. Each team creates a workflow for approving and viewing content before it’s live on the site.
 
-## Static Site Generator (SSG)
-
-A static site generator (SSG) is a platform that generates a full static HTML website based on raw data and a set of templates. An SSG automates the task of coding individual HTML pages and gets those pages ready to serve to users ahead of time. This results in a scalable, more performant site.
-
-Learn more about SSGs at https://jamstack.org/generators. 
-
 ## Drupal vs Netlify CMS 
 
 * With Netlify CMS, you don’t have to maintain multiple instances (staging and production) as you do with Drupal.
@@ -33,3 +27,9 @@ Currently, Federalist supports the following types of sites:
 ## GitHub
 
 GitHub is a repository for website files. GitHub can store multiple versions of a file at any given time. However, there is only one version that is published live. Content won’t be visible on the live website unless it is merged into the main branch on GitHub. Netlify CMS uses GitHub to handle merging so you don’t have to go into GitHub to publish content. There is no infrastructure (e.g. a database) that ACF OCIO needs to manage. All of the content is stored in GitHub, not in a database.
+
+## Static Site Generator (SSG)
+
+A static site generator (SSG) is a platform that generates a full static HTML website based on raw data and a set of templates. An SSG automates the task of coding individual HTML pages and gets those pages ready to serve to users ahead of time. This results in a scalable, more performant site.
+
+Learn more about SSGs at https://jamstack.org/generators. 
