@@ -1,12 +1,12 @@
-For local development, there are a few installation requirements.
+For local development, you'll need to install Ruby and NodeJS or Docker.
 
-### Ruby
+## Ruby
 
 * [Ruby](https://www.ruby-lang.org/en/documentation/installation/) is included on Mac, but it needs to be installed on Windows. The included Mac version might need to be upgraded.
 * Check to see if it’s installed and in the path with `ruby -v` inside the terminal. A version number should be returned if it’s set up correctly.
 * Also run `bundler -v` to see if Bundler is installed. [Bundler](https://bundler.io/docs.html) is a dependency bundler for Ruby, similar to NPM for NodeJS or Composer for PHP. If not, run `gem install bundler`.
 
-### NodeJS
+## NodeJS
 
 * [Download NodeJS](https://nodejs.org/en/download/). The installation includes Node’s package manager (NPM).
 * Check to see if it’s installed and in the path with `node -v` and `npm -v` in the terminal. You should see each command return a version number if everything is working properly.
@@ -24,7 +24,7 @@ Once you initiate the local server with `jekyll serve`, the site will be availab
 
 ## Docker
 
-Using Docker for local development means you’ll trade having to install Ruby and NodeJS for installing Docker, but Docker seems to be a slower local development experience overall. To use docker for local development, once [Docker is installed](https://docs.docker.com/get-docker/):
+Using Docker for local development means you’ll trade installing Ruby and NodeJS for installing Docker, but Docker seems to be a slower local development experience overall. To use Docker for local development, once [Docker is installed](https://docs.docker.com/get-docker/):
 * `git clone https://github.com/HHS/childcare-gov && cd childcare-gov`
 * `docker compose up`
 
