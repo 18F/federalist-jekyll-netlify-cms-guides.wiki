@@ -1,4 +1,4 @@
-## UI/App
+## Federalist UI/App
 
 The Jekyll version of ChildCare.gov is hosted on the Federalist platform. Each time code is pushed to the GitHub repo on any branch, a build is initiated on Federalist scoped to the branch that the changes were made on. You’ll want to [log in to Federalist](https://federalistapp.18f.gov/) to see builds and access other features.
 
