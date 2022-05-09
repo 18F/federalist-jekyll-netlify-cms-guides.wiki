@@ -1,5 +1,3 @@
-## Account access for content managers
-
 You’ll need access to two systems before you can edit content: GitHub and Federalist. 
 
 ## GitHub access
