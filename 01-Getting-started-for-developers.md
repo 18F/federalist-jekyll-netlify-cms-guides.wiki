@@ -1,4 +1,3 @@
-## Account access for developers 
 
 You will need access to two systems before you can view and/or manage builds: GitHub and Federalist. 
 
