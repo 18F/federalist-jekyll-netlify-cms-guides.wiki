@@ -12,6 +12,8 @@ The YAML configuration file for Jekyll can be found at _config.yml in the root o
 
 ![The beginning of _config.yml for ChildCare.gov](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image103.png)
 
+_The beginning of _config.yml for ChildCare.gov_
+
 Here’s a list of all the [Jekyll supported configuration values](https://jekyllrb.com/docs/configuration/). 
 
 ## Markdown/kramdown
@@ -26,11 +28,15 @@ Here’s an example of Markdown syntax and a kramdown IAL being used to add the 
 
 ![A snippet of Markdown from the COVID-19 page on ChildCare.gov.](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image110.png)
 
+_A snippet of Markdown from the COVID-19 page on ChildCare.gov._
+
 ## Front matter
 
 [Front matter](https://jekyllrb.com/docs/front-matter/) is an important concept in Jekyll and any file that contains a YAML front matter block will be processed as a special file by Jekyll. By default, the way to denote a front matter block is to fence one or more key-value pairs in a set of triple dashes.
 
 ![Three dashes delimiting the front matter block of en/about.md](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image108.png)
+
+_Three dashes delimiting the front matter block of en/about.md_
 
 From top to bottom in the screenshot above, these are giving Jekyll the answers to the questions:
 
@@ -53,6 +59,8 @@ Liquid has two main kinds of Markup that you’ll encounter:
 * **Tag Markup** is surrounded by a single curly brace and a percent sign on either side of the Liquid tag being used.
 
 ![A snippet from the state resource page layout: _layouts/state-page.html](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image107.png)
+
+_A snippet from the state resource page layout: _layouts/state-page.html_
 
 Let’s unpack the screenshot above. 
 
