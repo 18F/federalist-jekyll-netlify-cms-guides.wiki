@@ -1,5 +1,4 @@
-
-You will need access to two systems before you can view and/or manage builds: GitHub and Federalist. 
+You'll need access to two systems before you can view and/or manage builds: GitHub and Federalist. 
 
 ## GitHub access
 
