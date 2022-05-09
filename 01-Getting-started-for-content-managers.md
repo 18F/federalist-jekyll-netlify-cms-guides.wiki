@@ -1,0 +1,31 @@
+## Account access for content managers
+
+You’ll need access to two systems before you can edit content: GitHub and Federalist. 
+
+## GitHub access
+
+* [Create a GitHub account](https://docs.github.com/en/get-started/signing-up-for-github/signing-up-for-a-new-github-account) if you don’t already have one. 
+* [Enable two-factor authentication](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa) on your GitHub account.
+* Send your GitHub username to Helen Papadopoulos (Helen.Papadopoulos@acf.hhs.gov) and request access to the [HHS organization](https://github.com/HHS) if you don’t already have access, and request access to the [ChildCare.gov repository](https://github.com/HHS/childcare-gov).
+* Make sure you have **write access** to the repository. A developer with admin access can add you to the repository once you are added to the GitHub HHS organization.  
+* You will receive an invitation email from GitHub. Once you accept, then you can be added to Federalist.
+
+## Managing GitHub access for members
+
+![GitHub HHS Access Management page](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image30.png)
+
+* You can manage permissions at https://github.com/HHS/childcare-gov/settings/access 
+* See https://github.com/HHS/childcare-gov/settings/role_details for role descriptions. 
+* [Here's a GitHub resource](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/managing-teams-and-people-with-access-to-your-repository) on how to manage teams and people with access to your repository. 
+
+## Federalist and Netlify CMS access
+
+Once you have GitHub access, send an email to the Federalist support team (federalist-support@gsa.gov) with the following information:
+
+>**Subject:** Requesting Federalist access to childcare-gov
+> <br> **Name:** Your name
+> <br> **Email:** Your email
+> <br> **GitHub:** Your GitHub username
+> <br> **Requested group:** federalist-users
+
+Once you receive approval from Federalist, you should now be ready to log in to Netlify CMS: beta.childcare.gov/admin
