@@ -56,39 +56,51 @@ Liquid has two main kinds of Markup that you’ll encounter:
 
 Let’s unpack the screenshot above. 
 
-The layout opens with three dashes which delimits its front matter variables. Layouts within Jekyll can include other layouts and that’s how this layout starts, by specifying that it’s using the default layout (found at _layouts/default.html). 
-The filename of the layout specifies what you call the layout when you use it. Since this file is named state-page.html, you would specify layout: state-page to use it elsewhere. 
-The layout specifies one JavaScript file to be included. These are added to the end of the body so that they’re non-blocking to the render loop of the web browser. 
-After the front matter there’s a chunk of HTML with some Liquid syntax mixed into it. 
-There are several classes being applied to the different elements — these are part of the United States Web Design System (USDS), which is covered in this section.
-The first Liquid tag being used is assign which is a variable tag in Liquid used to assign a named variable to a value. Here we’re assigning sidenav to hold information from a file located at _data/navigation/state-pages/en.yml 
-The second Liquid tag is a control flow tag, if, that allows you to do boolean logic. Liquid supports all the normal control flow statements like if/else/else if as well case.
-The last Liquid tag is  include which tells Liquid we want to include the contents of another layout file within the current one.
+* The layout opens with three dashes which delimits its front matter variables. Layouts within Jekyll can include other layouts and that’s how this layout starts, by specifying that it’s using the default layout (found at `_layouts/default.html`). 
+* The filename of the layout specifies what you call the layout when you use it. Since this file is named `state-page.html`, you would specify `layout: state-page` to use it elsewhere. 
+* The layout specifies one JavaScript file to be included. These are added to the end of the body so that they’re non-blocking to the render loop of the web browser. 
+* After the front matter there’s a chunk of HTML with some Liquid syntax mixed into it. 
+* There are several classes being applied to the different elements — these are part of the United States Web Design System (USDS), which is covered in this section.
+* The first Liquid tag being used is `[assign](https://shopify.github.io/liquid/tags/variable/#assign)` which is a variable tag in Liquid used to assign a named variable to a value. Here we’re assigning sidenav to hold information from a file located at `_data/navigation/state-pages/en.yml` 
+* The second Liquid tag is a control flow tag, `[if](https://shopify.github.io/liquid/tags/control-flow/#if)`, that allows you to do boolean logic. Liquid supports all the normal control flow statements like `if/else/else if` as well case.
+* The last Liquid tag is `[include](https://shopify.github.io/liquid/tags/template/#include)` which tells Liquid we want to include the contents of another layout file within the current one.
 
 All of these instructions in the layout tell Jekyll exactly what content we want, where to put it, and how to style it. 
 
 It’s important to know that all of these Liquid tags are parsed during the build process in order to output the final styled markup page. You aren’t introducing any performance bottlenecks that would affect ChildCare.gov users by using some complex or lengthy set of instructions to Liquid. The build time may increase slightly over time, which affects the developer experience, but the website users are spared from any of that.
-Jekyll variables in Liquid templates
-Jekyll exposes several variables within Liquid to help you display the dynamic (parsed/rendered at build time) content you want to display. Here’s a list of them. 
 
-The two most important and commonly used are site and page. With the site variable, you can access any information from _config.yml as well as access any data loaded from YAML files placed in the _data folder.
-Accessing data files
-Any JSON, YAML, CSV, or TSV file placed into the _data folder will be loaded automatically by Jekyll. The data contained in these files will then be available in your templates via the site.data property and then the name of the file. For example: If I have _data/translations.yml then I would access any data within that file in my template with {{ site.data.translations.myKeyName }}. See Jekyll docs on data files.
-Accessing config variables
-If you have a key in _config.yml named phone_number then you would access that in your template by using {% site.phone_number %}. If you wanted to have a list of phone numbers, you could create a YAML file, name it phone_numbers.yml, and drop it in the _data folder and access the array of phone numbers in my template with {% assign phone_numbers = site.data.phone_numbers %}. Jekyll provides several extra metadata variables about the site that are useful. Check them out here.
-Accessing page variables
+## Jekyll variables in Liquid templates
+
+Jekyll exposes several variables within Liquid to help you display the dynamic (parsed/rendered at build time) content you want to display. [Here’s a list of them](https://jekyllrb.com/docs/variables/). 
+
+The two most important and commonly used are site and page. With the site variable, you can access any information from `_config.yml` as well as access any data loaded from YAML files placed in the `_data` folder.
+
+### Accessing data files
+
+Any JSON, YAML, CSV, or TSV file placed into the `_data` folder will be loaded automatically by Jekyll. The data contained in these files will then be available in your templates via the site.data property and then the name of the file. For example: If I have `_data/translations.yml` then I would access any data within that file in my template with `{{ site.data.translations.myKeyName }}`. See [Jekyll docs on data files](https://jekyllrb.com/docs/datafiles/).
+
+### Accessing config variables
+
+If you have a key in `_config.yml` named phone_number then you would access that in your template by using `{% site.phone_number %}`. If you wanted to have a list of phone numbers, you could create a YAML file, name it phone_numbers.yml, and drop it in the _data folder and access the array of phone numbers in my template with `{% assign phone_numbers = site.data.phone_numbers %}`. Jekyll provides several extra metadata variables about the site that are useful. [Check them out here](https://jekyllrb.com/docs/variables/#site-variables).
+
+### Accessing page variables
+
 With the page variable, you can access any of the front matter variables for the page in question. If your page has a front matter variable called title, you can render that in a template with {{ page.title }}. Jekyll also gives you some metadata about the pages, check those out here.
-United States Web Design System (USWDS)
-USWDS is a toolkit of principles, guidance, and code that makes it easier to build accessible, mobile-friendly government websites. It’s built with the 21st century integrated digital experience act (IDEA) in mind. We’ve applied many USWDS styles on ChildCare.gov.
 
-USWDS uses Sass instead of standard CSS. Sass offers many quality of life improvements for developers writing styles like nesting and modules to help make managing large stylesheets easier. 
+## United States Web Design System (USWDS)
 
-Important note: The current version of USWDS being used on ChildCare.gov is still using an old implementation of the Sass processing pipeline (rubysass) and therefore the actual stylesheet files are SCSS. As of April 2022, USWDS is preparing to release version 3 of USWDS, which will address those issues. Some work on the asset pipeline may be required at that time. The same asset pipeline work may also occur on the upstream 18F USWDS Jekyll Template from which the Jekyll version of ChildCare.gov very closely mimics.
+USWDS is a toolkit of principles, guidance, and code that makes it easier to build accessible, mobile-friendly government websites. It’s built with the [21st century integrated digital experience act](https://digital.gov/resources/21st-century-integrated-digital-experience-act/) (IDEA) in mind. We’ve applied many USWDS styles on ChildCare.gov.
 
-Although USWDS uses Sass/SCSS, much of the daily interaction with it for developers/designers is via all of the HTML classes that they expose style rules through. They provide classes for working with nearly every aspect of CSS properties such as margin and padding, a grid layout, flexbox, paragraph styles, and many more. An example of using these HTML classes to achieve a styling is by applying padding-y-2 and text-center to apply two units of vertical padding and align some text in the center of its element. Check out all of the USWDS utilities.
-Style overrides file
-When adding custom style directives, it should be placed in the custom styles file that is loaded last, located at: _sass/_uswds-theme-custom-styles.scss
+USWDS uses [Sass](https://sass-lang.com/documentation) instead of standard CSS. Sass offers many quality of life improvements for developers writing styles like nesting and modules to help make managing large stylesheets easier. 
+
+**Important note:** The current version of USWDS being used on ChildCare.gov is still using an old implementation of the Sass processing pipeline (rubysass) and therefore the actual stylesheet files are SCSS. As of April 2022, USWDS is preparing to release version 3 of USWDS, which will address those issues. Some work on the asset pipeline may be required at that time. The same asset pipeline work may also occur on the upstream [18F USWDS Jekyll Template](https://github.com/18F/federalist-uswds-jekyll) from which the Jekyll version of ChildCare.gov very closely mimics.
+
+Although USWDS uses Sass/SCSS, much of the daily interaction with it for developers/designers is via all of the HTML classes that they expose style rules through. They provide classes for working with nearly every aspect of CSS properties such as margin and padding, a grid layout, flexbox, paragraph styles, and many more. An example of using these HTML classes to achieve a styling is by applying `padding-y-2` and `text-center` to apply two units of vertical padding and align some text in the center of its element. [Check out all of the USWDS utilities](https://designsystem.digital.gov/utilities/).
+
+### Style overrides file
+
+When adding custom style directives, it should be placed in the custom styles file that is loaded last, located at: `_sass/_uswds-theme-custom-styles.scss`
 
 This file is primarily for CSS specificity overrides. It should be a last resort.
 
-Preferably, use the USWDS utility classes within HTML templates where possible. Also use design tokens in the _uswds-theme-settings.scss file.
+Preferably, use the USWDS [utility classes](https://designsystem.digital.gov/utilities/) within HTML templates where possible. Also use [design tokens](https://designsystem.digital.gov/design-tokens/) in the `_uswds-theme-settings.scss` file.
