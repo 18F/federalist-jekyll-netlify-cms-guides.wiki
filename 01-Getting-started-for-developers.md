@@ -33,4 +33,4 @@ You must also complete the GitHub oAuth process which authorizes Federalist.
 
 * Go to https://federalistapp.18f.gov/ 
 * Click the button **Agree and continue with GitHub.**
-* This will redirect you to GitHub to sign in and authorize Federalist. You can then sign into Federalist as well as the NetlifyCMS system.
+* This will redirect you to GitHub to sign in and authorize Federalist. You can then sign into Federalist as well as the Netlify CMS system.
