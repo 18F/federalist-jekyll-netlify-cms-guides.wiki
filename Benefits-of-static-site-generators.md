@@ -1,0 +1,3 @@
+## Performance, security, and organizational benefits
+
+Eliminating server-side processing and a database connection puts fewer bottlenecks between your content and your users and presents less surface area to attackers. You also benefit from reduced operational complexity with no servers or databases to correctly configure, provision, backup, operate, and maintain. Having your entire website and its configuration exist as static files makes it easy to keep the entire site under version control and push these files to multiple content delivery locations so users receive the content they requested in the fastest way possible.
