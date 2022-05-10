@@ -1,3 +1,5 @@
+## Contact the Federalist team
+
 Contact the Federalist support team at `federalist-support@gsa.gov` with any questions. 
 
 ## Additional resources
