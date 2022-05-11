@@ -8,16 +8,14 @@ Touchpoints allows your team to embed PRA-friendly feedback forms on your websit
 
 Touchpoints includes the following built-in templates: 
 
-1. **Recruiter template form** (PRA-approved)
-* For recruiting participants for user-centered design research
-* Solicit interest from people willing to provide additional feedback about a public web property or service
+* **Recruiter template form** (PRA-approved)
+This is for recruiting participants for user-centered design research. You can solicit interest from people willing to provide additional feedback about a public web property or service.
 
-2. **Open-ended contract form** (PRA-approved)
-* For soliciting general feedback for a public web property or service
+* **Open-ended contract form** (PRA-approved)
+This is for soliciting general feedback for a public web property or service.
 
-3. **Customer experience form template** (fast-track PRA approval)
-* For gathering customer experience feedback as defined in Section 280 of the OMB Circular A-11 on [Managing Customer Experience and Improving Service Delivery ](https://www.performance.gov/cx/assets/files/a11_2021-FY22.pdf?dg)
-* Has a “fast track PRA,” so it should only take a few weeks to get PRA approval
+* **Customer experience form template** (fast-track PRA approval)
+This is for gathering customer experience feedback as defined in Section 280 of the OMB Circular A-11 on [Managing Customer Experience and Improving Service Delivery ](https://www.performance.gov/cx/assets/files/a11_2021-FY22.pdf?dg). This a “fast track PRA,” so it should only take a few weeks to get PRA approval.
 
 See [Do I Need Clearance?](https://pra.digital.gov/do-i-need-clearance/) on pra.digital.gov to find out if you need PRA clearance when gathering other forms of information from the public. 
 
