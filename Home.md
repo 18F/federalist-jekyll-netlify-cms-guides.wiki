@@ -1,3 +1,3 @@
 Welcome to the ChildCare.gov wiki!
 
-This is where both content managers and developers can learn more about managing ChildCare.gov content on the Federalist platform.
+You'll find guides for both content managers and developers using the Federalist platform.
