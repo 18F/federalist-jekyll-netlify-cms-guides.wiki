@@ -27,4 +27,12 @@ Once you have GitHub access, send an email to the Federalist support team (feder
 > <br> **GitHub:** Your GitHub username
 > <br> **Requested group:** federalist-users
 
-Once you receive approval from Federalist, you should now be ready to log in to Netlify CMS: [beta.childcare.gov/admin](https://beta.childcare.gov/admin/#/collections/english_pages)
+Once you receive the invitation email from Federalist and accept it, you should be able to log in to Netlify CMS: [beta.childcare.gov/admin](https://beta.childcare.gov/admin/#/collections/english_pages)
+
+## GitHub oAuth process
+
+You must also complete the GitHub oAuth process which authorizes Federalist.
+
+* Go to https://federalistapp.18f.gov/ 
+* Click the button **Agree and continue with GitHub.**
+* This will redirect you to GitHub to sign in and authorize Federalist. You can then sign into Federalist as well as the Netlify CMS system.
