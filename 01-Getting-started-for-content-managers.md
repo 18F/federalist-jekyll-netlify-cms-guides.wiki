@@ -1,4 +1,4 @@
-You’ll need access to two systems before you can edit content: GitHub and Federalist. 
+You’ll need access to two systems — GitHub and Federalist — before you can edit content on the Netlify Content Management System.
 
 ## GitHub access
 
