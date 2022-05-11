@@ -1,6 +1,8 @@
-## Federalist UI/App
+## Using Federalist for the first time
 
-The Jekyll version of ChildCare.gov is hosted on the Federalist platform. Each time code is pushed to the GitHub repo on any branch, a build is initiated on Federalist scoped to the branch that the changes were made on. You’ll want to [log in to Federalist](https://federalistapp.18f.gov/) to see builds and access other features.
+The Jekyll version of ChildCare.gov is hosted on the Federalist platform. Each time code is pushed to the GitHub repo on any branch, a build is initiated on Federalist scoped to the branch that the changes were made on. 
+
+[Log in to Federalist](https://federalistapp.18f.gov/) to see builds and access other features.
 
 If it’s your first time going to Federalist, you may not see any sites listed when you sign in. To add the ChildCare.gov site to your Federalist UI, please do the following:
 * Copy the URL to the project on GitHub; as of April 2022 this would be: https://github.com/HHS/childcare-gov
@@ -10,9 +12,9 @@ If it’s your first time going to Federalist, you may not see any sites listed 
 
 ![Screenshot of adding the ChildCare.gov site to your Federalist account.](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image100.png)
 
-## Managing builds
+## Managing builds on Federalist
 
-After getting the site added to the Federalist UI, a link to `hhs/childcare-gov` should appear under the **Your sites** list, which is the main page that you land on after logging in. Once you click that link, you’ll see the **Build history** of the site.
+After adding ChildCare.gov to your Federalist account, a link to `hhs/childcare-gov` should appear under the **Your sites** list, which is the main page that you land on after logging in. Once you click that link, you’ll see the **Build history** of the site.
 
 ![Build history page for ChildCare.gov on Federalist.](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image101.png)
 
@@ -20,7 +22,7 @@ _Build history page for ChildCare.gov on Federalist_
 
 From the **Build history** page, you can see a list of builds and their different statuses; the build names are the branch names from GitHub. A yellow spinner image indicates that a build is in progress and has not yet completed. A green checkmark indicates that the build is done and you can see a **Preview site** link directly under the branch name.
 
-As of April 2022, builds typically take about 5 ½ to 6 minutes to complete. Within the UI you can click the **Refresh builds** button to see if the build you’re interested in has completed. You can also enable automatic page refreshes by clicking the **Auto Refresh: OFF** link which will make the build history area refresh automatically approximately every 15 seconds.
+As of April 2022, builds typically take about 5-6 minutes to complete. On the Federalist page, you can click the **Refresh builds** button to see if the build you’re interested in has completed. You can also enable automatic page refreshes by clicking the **Auto Refresh: OFF** link which will make the build history area refresh automatically approximately every 15 seconds.
 
 ## Deployment logs
 
