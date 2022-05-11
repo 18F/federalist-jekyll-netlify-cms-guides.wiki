@@ -8,7 +8,7 @@ During local development, if you change a YAML file, you have to build and run t
 
 ## Jekyll configuration
 
-The YAML configuration file for Jekyll can be found at _config.yml in the root of the code repository. This file currently contains a mix of Jekyll configuration options as well as some custom key-value pairs introduced by 18F to support the [Digital Analytics Platform ](https://digital.gov/guides/dap/), [Touchpoints ](https://touchpoints.digital.gov/), and the internationalization functionality which is covered in the **Multi-language setup** section.
+The YAML configuration file for Jekyll can be found at _config.yml in the root of the code repository. This file currently contains a mix of Jekyll configuration options as well as some custom key-value pairs introduced by 18F to support the [Digital Analytics Platform ](https://digital.gov/guides/dap/), [Touchpoints ](https://touchpoints.digital.gov/), and the internationalization functionality which is covered in the [Multi-language setup section](https://github.com/HHS/childcare-gov/wiki/08-Multi-language-setup-for-developers).
 
 ![The beginning of _config.yml for ChildCare.gov](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image103.png)
 
@@ -68,7 +68,7 @@ Let’s unpack the screenshot above.
 * The filename of the layout specifies what you call the layout when you use it. Since this file is named `state-page.html`, you would specify `layout: state-page` to use it elsewhere. 
 * The layout specifies one JavaScript file to be included. These are added to the end of the body so that they’re non-blocking to the render loop of the web browser. 
 * After the front matter there’s a chunk of HTML with some Liquid syntax mixed into it. 
-* There are several classes being applied to the different elements — these are part of the United States Web Design System (USDS), which is covered in this section.
+* There are several classes being applied to the different elements — these are part of the United States Web Design System (USDS), which is covered in the [USWDS section](https://github.com/HHS/childcare-gov/wiki/10-Jekyll-components#united-states-web-design-system-uswds).
 * The first Liquid tag being used is `[assign](https://shopify.github.io/liquid/tags/variable/#assign)` which is a variable tag in Liquid used to assign a named variable to a value. Here we’re assigning sidenav to hold information from a file located at `_data/navigation/state-pages/en.yml` 
 * The second Liquid tag is a control flow tag, `[if](https://shopify.github.io/liquid/tags/control-flow/#if)`, that allows you to do boolean logic. Liquid supports all the normal control flow statements like `if/else/else if` as well case.
 * The last Liquid tag is `[include](https://shopify.github.io/liquid/tags/template/#include)` which tells Liquid we want to include the contents of another layout file within the current one.
