@@ -1,4 +1,4 @@
-You’ll need access to two systems — GitHub and Federalist — before you can edit content on the Netlify Content Management System (CMS).
+You’ll need access to two systems — GitHub and Federalist — before you can manage ChildCare.gov content on the Federalist platform.
 
 ## GitHub access
 
@@ -27,11 +27,11 @@ Once you have GitHub access, send an email to the Federalist support team (feder
 > <br> **GitHub:** Your GitHub username
 > <br> **Requested group:** federalist-users
 
-Once you receive the invitation email from Federalist and accept it, you should be able to log in to Netlify CMS: [beta.childcare.gov/admin](https://beta.childcare.gov/admin/#/collections/english_pages)
+Once you receive the invitation email from Federalist and accept it, you should be able to log in to Netlify Content Management System (CMS), which is the built-in CMS for the Federalist platform: [beta.childcare.gov/admin](https://beta.childcare.gov/admin/#/collections/english_pages)
 
 ## GitHub oAuth process
 
-To avoid having trouble logging in, you must also complete the GitHub oAuth process which authorizes Federalist.
+To avoid having trouble logging in to Netlify CMS, you must also complete the GitHub oAuth process which authorizes Federalist.
 
 * Go to https://federalistapp.18f.gov/ 
 * Click the button **Agree and continue with GitHub.**
