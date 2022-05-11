@@ -31,7 +31,7 @@ Once you receive the invitation email from Federalist and accept it, you should 
 
 ## GitHub oAuth process
 
-You must also complete the GitHub oAuth process which authorizes Federalist.
+To avoid having trouble logging in, you must also complete the GitHub oAuth process which authorizes Federalist.
 
 * Go to https://federalistapp.18f.gov/ 
 * Click the button **Agree and continue with GitHub.**
