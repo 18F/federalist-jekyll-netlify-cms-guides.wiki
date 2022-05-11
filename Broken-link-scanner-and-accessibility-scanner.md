@@ -1,4 +1,4 @@
-There are two main GitHub actions included with the ChildCare.gov site. The first is a NodeJS script that attempts to find any broken links that might exist on the state resource pages on ChildCare.gov. The second is an accessibility scanner named Pa11y.
+There are two main GitHub actions included with the ChildCare.gov site. The first is a broken link scanner, which is a NodeJS script that attempts to find any broken links that might exist on the State Resource pages on ChildCare.gov. The second is Pa11y, an accessibility scanner.
 
 ## Broken link scanner
 
