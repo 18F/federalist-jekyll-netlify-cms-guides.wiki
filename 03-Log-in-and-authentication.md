@@ -1,4 +1,4 @@
-Once Netlify CMS is enabled on production for ChildCare.gov, you’ll be able to navigate to https://ChildCare.gov/admin. Since Netlify CMS is currently enabled on the beta site, you’ll follow the below log-in steps.
+Once Netlify CMS is enabled on production for ChildCare.gov, you’ll be able to navigate to https://ChildCare.gov/admin. Since Netlify CMS is currently enabled on the beta site, follow the below log-in steps.
 
 1. Go to Netlify CMS: https://beta.childcare.gov/admin
 2. Log in with your GitHub credentials.
