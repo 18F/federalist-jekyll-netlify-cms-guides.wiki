@@ -26,4 +26,4 @@ Once you have GitHub access, send an email to the Federalist support team (feder
 > <br> **GitHub:** Your GitHub username
 > <br> **Requested group:** federalist-users
 
-Once you receive approval from Federalist, you should now be ready to log in to Netlify CMS: beta.childcare.gov/admin
+Once you receive approval from Federalist, you should now be ready to log in to Netlify CMS: [beta.childcare.gov/admin](https://beta.childcare.gov/admin/#/collections/english_pages)
