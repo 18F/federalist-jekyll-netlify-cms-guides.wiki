@@ -5,8 +5,8 @@ You’ll need access to two systems — GitHub and Federalist — before you can
 * [Create a GitHub account](https://docs.github.com/en/get-started/signing-up-for-github/signing-up-for-a-new-github-account) if you don’t already have one. 
 * [Enable two-factor authentication](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa) on your GitHub account.
 * Send your GitHub username to Helen Papadopoulos (Helen.Papadopoulos@acf.hhs.gov) and request access to the [HHS organization](https://github.com/HHS) if you don’t already have access, and request access to the [ChildCare.gov repository](https://github.com/HHS/childcare-gov).
-* **Note for content managers:** Make sure you have **write access** to the repository. A developer with admin access can add you to the repository once you are added to the GitHub HHS organization.  
-* **Note for developers:** You must have **push access** to merge changes to the site, which means you need at least **write access**.
+* **Note for content managers:** Make sure you have `write access` to the repository. A developer with admin access can add you to the repository once you are added to the GitHub HHS organization.  
+* **Note for developers:** You must have `push access` to merge changes to the site, which means you need at least `write access`. When you encounter an action you need to do but can't do with write access, you may need to bump up your role to have more privileges (such as to `admin access`). 
 * You will receive an invitation email from GitHub. Once you accept, you can be added to Federalist.
 
 ## Managing GitHub access for members
