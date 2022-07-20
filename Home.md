@@ -4,8 +4,8 @@ You'll find guides for both content managers and developers managing ChildCare.g
 
 ## Contributors:
 
-Erin Strenio
+Erin Strenio [@erinzstrenio](https://github.com/erinzstrenio)
 
-Caley Woods
+Caley Woods [@caleywoods](https://github.com/caleywoods)
 
-Claire Annan
+Claire Annan [@cannandev](https://github.com/cannandev)
