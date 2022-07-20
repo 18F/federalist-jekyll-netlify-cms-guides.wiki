@@ -8,7 +8,7 @@ One of the pain points of managing content on ChildCare.gov is that each state r
 
 The broken link scanner is a NodeJS script that was created to help shift this process from reactive to proactive and reduce the amount of time that broken links exist on ChildCare.gov. The scanner lives in `scripts/scan-links.js` and is set up as a GitHub action that can be run on demand within the GitHub UI. The configuration file for it lives in `.github/workflows/main.yml`. You can see the version of Node used by looking for `node-version` in that file. At the time of writing this document, that was `14.x`.
 
-![Broken links scan](https://github.com/HHS/childcare-gov/blob/main/wiki/images/image105.png)
+![Broken links scan](https://raw.githubusercontent.com/18F/federalist-jekyll-netlify-cms-guides/main/images/image105.png)
 
 _Broken links scan_
 
