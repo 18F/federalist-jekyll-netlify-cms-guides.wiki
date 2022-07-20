@@ -13,6 +13,6 @@ Contact the Federalist support team at `federalist-support@gsa.gov` with any que
 
 ### Jekyll
 
-* [Jekyll dev docs] (https://jekyllrb.com/docs/)
-* [Jekyll StackOverflow tag] (https://stackoverflow.com/questions/tagged/jekyll)
-* [Liquid syntax cheat sheet] (https://gist.github.com/JJediny/a466eed62cee30ad45e2)
+* [Jekyll dev docs](https://jekyllrb.com/docs/)
+* [Jekyll StackOverflow tag](https://stackoverflow.com/questions/tagged/jekyll)
+* [Liquid syntax cheat sheet](https://gist.github.com/JJediny/a466eed62cee30ad45e2)
